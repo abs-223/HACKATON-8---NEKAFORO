@@ -1,41 +1,27 @@
-// ===== RELAIS =====
+// varible
 const int relaisPompe1 = 7;
 const int relaisPompe2 = 8;
 const int relaisPompe3 = 9;
 const int relaisPompe4 = 10;
-
-// ===== BOUTONS =====
 const int bouton1 = 2;
 const int bouton2 = 3;
 const int bouton3 = 4;
 const int bouton4 = 5;
-
-// ===== CAPTEURS HUMIDITE =====
 const int humidite1 = A0;
 const int humidite2 = A1;
 const int humidite3 = A2;
 const int humidite4 = A3;
-
-// ===== COMPTEURS DE PULSES =====
 volatile long pulsesPompe1 = 0;
 volatile long pulsesPompe2 = 0;
 volatile long pulsesPompe3 = 0;
-
-// ===== PINS FLOW SENSOR =====
 const int capteurDebit1 = 18;
 const int capteurDebit2 = 19;
 const int capteurDebit3 = 20;
-
-// ===== CALIBRATION =====
 const float pulsesParLitre = 410.0;
-
-// ===== ETATS =====
 bool pompe1Active = false;
 bool pompe2Active = false;
 bool pompe3Active = false;
 bool pompe4Active = false;
-
-// ===== INTERRUPTIONS =====
 void pulse1() { pulsesPompe1++; }
 void pulse2() { pulsesPompe2++; }
 void pulse3() { pulsesPompe3++; }
