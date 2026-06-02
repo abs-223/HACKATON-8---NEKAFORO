@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion - NEKAFORO</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="leaf leaf-1"></div>
+    <div class="leaf leaf-2"></div>
+    <div class="leaf leaf-3"></div>
+
+    <div class="login-container">
+        <div class="card">
+
+            <!-- <div class="logo-wrap">
+                <div class="logo-placeholder">
+                       <img src="logo.png" alt="logo">s
+                    NEKAFORO
+                    <span>Votre logo ici</span>
+                </div>
+            </div> -->
+
+
+            <div class="logo-wrap">
+    <div class="logo-placeholder">
+        <img src="logo.png" alt="Logo NEKAFORO">
+    </div>
+</div>
+
+            <h1 class="card-title">Connexion</h1>
+            <p class="card-subtitle">
+                Accédez à votre tableau de bord d'irrigation
+            </p>
+
+            <div class="field-group">
+                <label for="username">Nom d'utilisateur</label>
+
+                <div class="input-wrap">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="Entrez votre nom d'utilisateur"
+                    >
+                </div>
+            </div>
+
+            <div class="field-group">
+                <label for="password">Mot de passe</label>
+
+                <div class="input-wrap">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="11" width="18" height="11" rx="2"/>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Entrez votre mot de passe"
+                    >
+                </div>
+            </div>
+
+            <div class="error-msg" id="errorMsg">
+                Identifiants incorrects.
+            </div>
+
+            <button class="btn-login" id="loginBtn">
+                Se connecter
+            </button>
+
+            <!-- <div class="card-footer">
+                <span class="version-dot"></span>
+                NEKAFORO Smart Irrigation v1.0 · 2026
+            </div> -->
+
+        </div>
+    </div>
+
+    <script src="scrip.js"></script>
+
+</body>
+</html>
